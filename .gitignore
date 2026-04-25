@@ -91,3 +91,5 @@ coverage/
 *.bin
 *.pkl
 *.joblib
+.env.*
+*.pyc
