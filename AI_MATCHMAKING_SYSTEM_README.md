@@ -1,5 +1,7 @@
 # AI-Powered Internship Matchmaking System
 
+Link - smart-internship-match.vercel.app
+
 ## Overview
 
 This document describes the comprehensive AI-powered internship matchmaking system implemented for the CareerCraft platform. The system replaces the previous simple rule-based matching with an advanced solution that combines multiple AI techniques for optimal student-internship matching.
